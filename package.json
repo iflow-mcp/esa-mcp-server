@@ -1,5 +1,5 @@
 {
-  "name": "esa-mcp-server",
+  "name": "@iflow-mcp/esa-mcp-server",
   "description": "esa の Model Context Protocol サーバー実装",
   "version": "0.1.1",
   "type": "module",
